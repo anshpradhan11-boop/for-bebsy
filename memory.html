@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Story ❤️</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(120deg, #f6d365, #fda085);
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 30px 10px;
+      color: white;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 600px;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      background: white;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -2px;
+    }
+
+    .entry {
+      padding: 20px 30px;
+      position: relative;
+      width: 50%;
+    }
+
+    .entry.left {
+      left: 0;
+    }
+
+    .entry.right {
+      left: 50%;
+    }
+
+    .entry::before {
+      content: '❤️';
+      position: absolute;
+      top: 20px;
+      right: -12px;
+      font-size: 20px;
+    }
+
+    .entry.right::before {
+      left: -12px;
+    }
+
+    .content {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .date {
+      font-size: 12px;
+      color: gray;
+      margin-bottom: 5px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    @media screen and (max-width: 600px) {
+      .entry {
+        width: 100%;
+        left: 0 !important;
+        margin-bottom: 20px;
+      }
+
+      .timeline::after {
+        left: 20px;
+      }
+
+      .entry::before {
+        left: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<h1>Our Story ❤️</h1>
+
+<div class="timeline">
+
+  <div class="entry left">
+    <div class="content">
+      <div class="date">Day 1</div>
+      <h3>First Time We Talked 💬</h3>
+      <p>I still remember the first time we talked at your house…  
+      I didn’t know then that this moment would mean so much to me.  
+      But somehow, everything started right there ❤️</p>
+      <img src="https://via.placeholder.com/400x250" alt="">
+    </div>
+  </div>
+
+  <div class="entry right">
+    <div class="content">
+      <div class="date">First Meet</div>
+      <h3>Our First Meeting 🌸</h3>
+      <p>I still can’t believe I just came to meet you without any plan…  
+      no expectations, no idea what would happen.  
+      I just wanted to see you.  
+
+      And somehow, that turned into one of the best decisions I’ve ever made ❤️.</p>
+      <img src="https://via.placeholder.com/400x250" alt="">
+    </div>
+  </div>
+
+  <div class="entry left">
+    <div class="content">
+      <div class="date">Special Day</div>
+      <h3>Our Favorite Memory ❤️</h3>
+      <p>It’s funny how my favorite memory is also the first day I came to meet you…  
+      maybe because that’s where everything truly began.  
+
+      But at the same time, there are countless moments with you  
+      that I could call my favorite.  
+
+      Every little moment with you somehow becomes special ❤️</p>
+      <img src="https://via.placeholder.com/400x250" alt="">
+    </div>
+  </div>
+
+  <div class="entry right">
+    <div class="content">
+      <div class="date">Today</div>
+      <h3>Still Falling for You 💖</h3>
+      <p>I’m still falling for you… more and more every day.  
+      And no matter how much I love you now,  
+      I know I want to love you even more with time.  
+
+      This is just the beginning of us ❤️
+      And I still choose you every single day.</p>
+      <img src="https://via.placeholder.com/400x250" alt="">
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
